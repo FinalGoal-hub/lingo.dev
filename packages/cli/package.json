@@ -63,7 +63,7 @@
     "zod": "^3.24.1"
   },
   "devDependencies": {
-    "@types/cors": "^2.8.17",
+    "@types/cors": "^2.8.19",
     "@types/diff": "^6.0.0",
     "@types/express": "^5.0.0",
     "@types/glob": "^8.1.0",
